@@ -1,0 +1,14 @@
+pytesseract
+opencv-python
+pdf2image
+Pillow
+indic-nlp-library
+langdetect
+nltk
+spacy
+neo4j
+scikit-learn
+transformers
+torch
+fastapi
+uvicorn
